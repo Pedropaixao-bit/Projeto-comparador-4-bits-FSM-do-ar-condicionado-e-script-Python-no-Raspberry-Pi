@@ -1,0 +1,3 @@
+# Opcional no Raspberry Pi (use um dos fluxos de leitura DHT22):
+# Adafruit-DHT
+# OU pacotes CircuitPython (ex.: adafruit-circuitpython-dht, board vem do bundle do Pi)
